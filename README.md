@@ -52,6 +52,10 @@ pip install -r requirements.txt
 5. Run all cells from beginning to end in each notebook (`Q1_neural_spikes.ipynb` and `Q2_laptop_analysis.ipynb`).
 6. The results and visualizations will be generated during execution.
 
+### Clean Environment Verification
+
+We tested both notebooks in a new virtual environment (`.venv`) on Windows using Python 3.14.3. We installed the libraries from `requirements.txt` and ran `pip check`, which reported no broken requirements. We ran both notebooks from beginning to end and verified that they used the Python interpreter from the new environment. Both notebooks reached their final sections and regenerated all 12 figures (8 for Question 1 and 4 for Question 2).
+
 ## 5. Main Findings
 
 ### Question 1: Neural Spike Patterns
